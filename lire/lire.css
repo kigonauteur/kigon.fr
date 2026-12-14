@@ -48,3 +48,10 @@ sup.nb a{text-decoration:none;font-size:.75em;padding:0 .1em}
 .tome p{margin:0;color:var(--gris)}
 .licence{margin-top:2.5rem;font-size:.95rem;color:var(--gris)}
 footer{max-width:38rem;margin:0 auto;padding:1.5rem 16px 3rem;font-size:.9rem;color:var(--gris);border-top:1px solid var(--filet)}
+
+/* Sceau d'Izanami dans le texte : un dossier des archives se rattache à ce passage */
+.texte a.oeuf{display:inline-block;margin-left:.25em;vertical-align:-.18em;line-height:0;text-decoration:none;border-radius:50%;scroll-margin-top:30vh}
+.texte a.oeuf img{width:1.15em;height:1.15em;transition:transform .2s}
+.texte a.oeuf:hover img,.texte a.oeuf:focus-visible img{transform:scale(1.2)}
+.texte a.oeuf:target img{animation:oeuf 1.6s ease-out 1}
+@keyframes oeuf{0%{transform:scale(1.6)}100%{transform:scale(1)}}
